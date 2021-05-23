@@ -13,7 +13,7 @@
 
 | Projects |
 | -- |
-| [BrowseHistory](https://github.com/devrath/glowing-designpatterns/wiki/State-design-pattern#project-toolbox) |
+| [BrowseHistory](https://github.com/devrath/glowing-designpatterns/wiki/Iterator-design-pattern#project-browsehistory) |
 
 
 ***
