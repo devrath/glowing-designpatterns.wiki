@@ -17,7 +17,7 @@
 
 
 ### **`Project`**: ImageStorage 
-* [CODE](https://github.com/devrath/glowing-designpatterns/tree/main/DesignPatterns/StrategyDesignPattern/ImageStorage)
+* [CODE](https://github.com/devrath/glowing-designpatterns/blob/main/images/strategyDesignDemo1.png)
 
 ![ImageStorage]()
 
