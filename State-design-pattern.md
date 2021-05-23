@@ -8,7 +8,7 @@
 
 | Projects |
 | -- |
-| [Tool](https://github.com/devrath/glowing-designpatterns/wiki/State-design-pattern#project-toolbox) |
+| [ToolBox](https://github.com/devrath/glowing-designpatterns/wiki/State-design-pattern#project-toolbox) |
 
 
 ***
