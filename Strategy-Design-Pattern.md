@@ -13,7 +13,7 @@
 
 | Projects |
 | -- |
-| [ImageStorage](https://github.com/devrath/glowing-designpatterns/tree/main/DesignPatterns/StrategyDesignPattern/ImageStorage) |
+| [ImageStorage](https://github.com/devrath/glowing-designpatterns/wiki/Strategy-Design-Pattern#project-imagestorage) |
 
 
 ***
@@ -23,5 +23,5 @@
 ### **`Project`**: ImageStorage 
 * [CODE](https://github.com/devrath/glowing-designpatterns/tree/main/DesignPatterns/StrategyDesignPattern/ImageStorage)
 
-![ImageStorage](https://github.com/devrath/glowing-designpatterns/blob/main/images/iteratordemo1.png)
+![ImageStorage]()
 
