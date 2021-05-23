@@ -15,4 +15,7 @@
 
 
 ### **`Project`**: Editor
+
 ![Demo1](https://github.com/devrath/glowing-designpatterns/blob/main/images/momentoDpEditorDemo1.png)
+
+* There are three pars here `originator`, `momento`, `care-taker`
