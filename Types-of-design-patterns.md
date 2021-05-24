@@ -8,7 +8,10 @@
 * **`Behavioral Design Patterns`**: -> These are about different ways the objects communicate with each other.
 
 
-| **`Creational Design Patterns`** |
+***
+
+
+| **`Behavioral Design Patterns`** |
 | -- |
 | [Command Design Pattern](https://github.com/devrath/glowing-designpatterns/wiki/Command-Design-Pattern) |
 | [Iterator design pattern](https://github.com/devrath/glowing-designpatterns/wiki/Iterator-design-pattern) |
