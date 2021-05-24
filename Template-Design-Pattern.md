@@ -9,7 +9,7 @@
 
 | Projects |
 | -- |
-| [BankExample](https://github.com/devrath/glowing-designpatterns/tree/main/DesignPatterns/TemplateMethodDesignPattern/BankExample) |
+| [BankExample](https://github.com/devrath/glowing-designpatterns/wiki/Template-Design-Pattern#project-bankexample) |
 
 ***
 
