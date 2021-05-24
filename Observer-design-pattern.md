@@ -7,7 +7,7 @@
 
 | Projects |
 | -- |
-| [DataChangeNotify](https://github.com/devrath/glowing-designpatterns/wiki/Memento-Design-Pattern#project-editor) |
+| [DataChangeNotify](https://github.com/devrath/glowing-designpatterns/wiki/Observer-design-pattern#project-datachangenotify) |
 
 
 ***
