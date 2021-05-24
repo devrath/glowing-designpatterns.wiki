@@ -14,7 +14,6 @@
 | -- |
 | [DataChangeNotify](https://github.com/devrath/glowing-designpatterns/wiki/Observer-design-pattern#project-datachangenotify) |
 
-![representation](https://github.com/devrath/glowing-designpatterns/blob/main/images/observerDpDemo1.png)
 
 
 ***
@@ -23,3 +22,5 @@
 
 ### **`Project`**: DataChangeNotify
 * [CODE](https://github.com/devrath/glowing-designpatterns/tree/main/DesignPatterns/ObserverDesignPattern/DataChangeNotify)
+
+![representation](https://github.com/devrath/glowing-designpatterns/blob/main/images/observerDpDemo1.png)
