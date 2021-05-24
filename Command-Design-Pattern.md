@@ -5,7 +5,7 @@
 
 | Projects |
 | -- |
-| [ViewWidgets](https://github.com/devrath/glowing-designpatterns/wiki/Iterator-design-pattern#project-browsehistory) |
+| [ViewWidgets](https://github.com/devrath/glowing-designpatterns/wiki/Command-Design-Pattern#project-viewwidgets) |
 
 
 ***
