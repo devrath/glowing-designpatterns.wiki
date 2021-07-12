@@ -1,4 +1,4 @@
-## General reference scenario Scenario
+## General reference scenario
 
 * Consider a scenario where you have gone for a brunch in a hotel. 
 * In the hotel there are many items on the table kept so you can take them one by one.
