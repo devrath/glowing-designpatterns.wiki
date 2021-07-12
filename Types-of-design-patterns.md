@@ -27,7 +27,7 @@
 | **`Creational Design Patterns`** | **`Structural Design Patterns`** | **`Behavioral Design Patterns`** |
 | -- | -- | -- |
 | [Builder](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Builder-Design-Pattern) | [Adapter]() | [Command]() |
-| [Dependency Injection]() | [Facade]() | [Observer]() |
+| [Dependency Injection](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Dependency-Injection-Design-Pattern) | [Facade]() | [Observer]() |
 | [Singleton]() | [Decorator]() | [Strategy]() |
 | [Factory]() | [Composite]() | [State]() |
 
