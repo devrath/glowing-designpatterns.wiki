@@ -1,1 +1,21 @@
-v
+## `Defining the concept`
+* This type of pattern signifies that there should be a single instance of object available which is having a global access point.
+* This is useful in a scenario where we want to restrict the creation of multiple instances because wherever its used its the same state needed like a database or a network object. 
+
+## `Creating and using singleton in kotlin`
+* Unlike other languages, defining a singleton is very simple 
+```kotlin
+object ExampleSingleton {
+  fun exampleMethod() { }
+}
+```
+* `When we want to use this singleton we add`
+```kotlin
+ExampleSingleton.exampleMethod()
+```
+* By using the `Object` we can make sure the same instance of that object is available throughout the application.
+
+## `Things to keep in mind while using singleton`
+* Even though it is the simplest of all the patterns, There is more possibility that it might be overused and result in scenario where it is hard to track the state and may become hard to maintain.
+
+
