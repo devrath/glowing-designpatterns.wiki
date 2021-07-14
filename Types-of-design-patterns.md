@@ -4,7 +4,9 @@
 
 
 * **`Creational Design Patterns`**: -> These are about different ways of creating objects.
+  * Here the instantiation of the object is made simple
 * **`Structural Design Patterns`**: -> These are about the relationship between the objects.
+  * Organizing the parts of the classes and objects into a certain way so that they perform certain things
 * **`Behavioral Design Patterns`**: -> These are about different ways the objects communicate with each other.
 
 
