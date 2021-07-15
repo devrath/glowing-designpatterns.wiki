@@ -25,6 +25,30 @@ class ComputerBluetooth {
 }
 ```
 
+_**`We need to make an adapter class and make our new device that has a Bluetooth compatible with our computer Bluetooth`**_
 
+```java
+class BluetoothDeviceAdapter {
+  
+  private final ThirdPartyBluetoothDevice thirdPartyBluetoothDevice;
+  
+  public BluetoothDeviceAdapter(final ThirdPartyBluetoothDevice thirdPartyBluetoothDevice) {
+        this.thirdPartyBluetoothDevice = thirdPartyBluetoothDevice;
+  }
 
+  public void connect(final ThirdPartyBluetoothDevice thirdPartyBluetoothDevice){
+       ComputerBluetooth computerBluetooth = new ComputerBluetooth(
+                                                                   new ThirdPartyBluetoothDevice( 
+                                                                               thirdPartyBluetoothDevice.getName(),
+                                                                               thirdPartyBluetoothDevice.getPortNumber()
+                                                                   ))
+       connect(computerBluetooth);
+  }
+}
+```
+_**`We use it as follows`**_
 
+```java
+BluetoothDeviceAdapter bluetoothDeviceAdapter = new BluetoothDeviceAdapter(ThirdPartyBluetoothDevice());
+bluetoothDeviceAdapter.connect(bluetoothDeviceAdapter)
+```
