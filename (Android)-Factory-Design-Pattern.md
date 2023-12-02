@@ -4,7 +4,7 @@
   
 | **``Contents``** |
 | ------------ |
-| [Gangs of Four(GOF) - Definition]() |
+| [Gangs of Four(GOF) - Definition](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Factory-Design-Pattern#gangs-of-fourgof---definition) |
 | [General reference scenario]() |
 | [In the context of programming]() |
 | [Examples in Android]() |
