@@ -2,10 +2,10 @@
   
 | **``Contents``** |
 | ------------ |
-| [General reference scenario]() |
-| [In the context of programming]() |
-| [Examples in Android]() |
-| [Programming example]() |
+| [General reference scenario](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Builder-Design-Pattern#general-reference-scenario) |
+| [In the context of programming](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Builder-Design-Pattern#in-the-context-of-programming) |
+| [Examples in Android](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Builder-Design-Pattern#examples-in-android) |
+| [Programming example](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Builder-Design-Pattern#programming-example) |
 
 </div>
 
