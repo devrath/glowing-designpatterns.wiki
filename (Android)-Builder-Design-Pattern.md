@@ -1,14 +1,17 @@
-## General reference scenario
+## `General reference scenario`
+![Chinese-Buffet-Songoku-Shinagawa-Prince-Hotel-tokyo_170404_1](https://github.com/devrath/glowing-designpatterns/assets/1456191/a89f82ce-7769-41ed-b00d-e6fccb23f468)
 
-* Consider a scenario where you have gone for a brunch in a hotel. 
-* In the hotel there are many items on the table kept so you can take them one by one.
-* Now as you travel one by one on each item some you want and add it to your plate to eat and others you don't add and ignore but you could have added it if you wanted it. 
+* Consider a scenario where you have gone for brunch in a hotel 🏨  
+* In the hotel there are many items on the table so you can take them one by one.
+* Now as you travel 🗺️ one by one on each item some you want and add it to your plate to eat and others you don't add and ignore but you could have added it if you wanted it. 
 * Meaning to say is adding somethings are optional and not compulsory.
 * In the end once the items on the plate are ready, we start to eat the food.
 
----> Thus, the Builder pattern simplifies the process of creating objects and we choose the properties that we apply for an object and finally build the object!. A different set of choices will result in a different object.
+### **In the context of programming**: 
+Thus, the Builder pattern simplifies the process of creating objects and we choose the properties that we apply for an object and finally build the object. A different set of choices will result in a different object.
  
-
+### `Examples in android`
+#### `Example 1:-> Used in building the alert dialog`
 ```kotlin
 AlertDialog.Builder(this)
   .setTitle("Add food type - 1")
@@ -20,5 +23,12 @@ AlertDialog.Builder(this)
     // "OK" action
   }
   .show()
-
 ```
+#### `Example 1:-> Used in building the Retrofit object`
+```kotlin
+Retrofit.Builder()
+.baseUrl("https://api.example.com/")
+.addConverterFactory(GsonConverterFactory.create())
+.build()
+```
+
