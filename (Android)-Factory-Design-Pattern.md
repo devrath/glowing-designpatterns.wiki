@@ -7,7 +7,6 @@
 | [Gangs of Four(GOF) - Definition](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Factory-Design-Pattern#gangs-of-fourgof---definition) |
 | [General reference scenario]() |
 | [In the context of programming]() |
-| [Examples in Android]() |
 | [Programming example]() |
 | [Programming example observation]() |
 
@@ -18,67 +17,86 @@
 This design pattern takes the responsibility of instantiating the object from the existing class to the factory class.
 
 ## `General reference scenario`
+* Assume that there is a factory 🏭 that prepares the coffee for the customer.
+* Assume the coffee factory can prepare hundreds of types of coffee.
+* Customer has the option to select the coffee type from the menu and provide the input to the coffee factory
+* The customer does not know how the coffee gets created because it's a complex process.
+* All the customer does is input to the factory, Hey I need this coffee and the coffee factory decides which mechanism can be used to prepare the coffee based on the input the customer is provided and returns that specific type of coffee.
+* Now the customer can enjoy the delirious coffee once the coffee gets delivered to the customer.
 
-
-
-
-
-
-
-
-
-## `Defining the factory design pattern`
-* As the name suggests, this pattern takes care of the logic involved in creating the object.
-* It takes input and based on the input the object is created or instantiated.
-* It comes in handy when we are dealing with many common object types.
-
-```kotlin
-// -> This is the basic interface of all the hosting plan types
-interface HostingPackageInterface {
-  fun getServices(): List<String>
+## `Programming example`
+**Coffee.java**
+```java
+public interface Coffee {
+    String name();
+    Boolean isHot();
 }
-
-// -> These are the types of plans
-enum class HostingPackageType {
-  STANDARD,
-  PREMIUM
+```
+**CoffeeAmericano.java**
+```java
+public class CoffeeAmericano implements Coffee {
+    @Override
+    public String name() { return "CoffeeAmericano";}
+    @Override
+    public Boolean isHot() { return false; }
 }
-
-// -> This is a concrete implementation of STANDARD type
-class StandardHostingPackage : HostingPackageInterface {
-  override fun getServices(): List<String> {
-    return ...
-  }
+```
+**CoffeeLatte.java**
+```java
+public class CoffeeLatte implements Coffee {
+    @Override
+    public String name() { return "CoffeeLatte"; }
+    @Override
+    public Boolean isHot() { return true; }
 }
-
-// -> This is a concrete implementation of PREMIUM type
-class PremiumHostingPackage : HostingPackageInterface {
-  override fun getServices(): List<String> {
-    return ...
-  }
+```
+**CoffeeType.java**
+```java
+public enum CoffeeType {
+    COFFEE_LATTE, COFFEE_AMERICANO
 }
+```
+**CoffeeFactory.java**
+```java
+public class CoffeeFactory {
 
-// -> This is a factory class takes care of creating the object and encapsulating the creatin logic of each type
-object HostingPackageFactory {
-  // -> Based on certain input certain concrete implementation is returned for each plan.
-  fun getHostingFrom(type: HostingPackageType): HostingPackageInterface {
-    return when (type) {
-      HostingPackageType.STANDARD -> {
-        StandardHostingPackage()
-      }
-      HostingPackageType.PREMIUM -> {
-        PremiumHostingPackage()
-      }
+    CoffeeType coffeeType;
+
+    CoffeeFactory(CoffeeType coffeeType) {
+        this.coffeeType = coffeeType;
     }
-  }
+
+    public Coffee getCoffee(){
+        if(coffeeType==CoffeeType.COFFEE_LATTE){
+            return new CoffeeLatte();
+        }else if(coffeeType==CoffeeType.COFFEE_AMERICANO) {
+            return new CoffeeAmericano();
+        }else{
+            throw new IllegalArgumentException();
+        }
+    }
 }
+```
+**Main.java**
+```
+public class Main {
+    public static void main(String[] args) {
+        // Creating the factory instance: -> Observe We just pass Type
+        CoffeeFactory factory = new CoffeeFactory(CoffeeType.COFFEE_AMERICANO);
+        // We create the coffee from factory object
+        Coffee coffee = factory.getCoffee();
+        // Now we can access the implementations of factory
+        System.out.println("CoffeeName:-> "+coffee.name());
+        System.out.println("CoffeeStatusIsItHot:-> "+coffee.isHot());
+    }
+}
+```
+**Output**
+```java
+CoffeeName:-> CoffeeAmericano
+CoffeeStatusIsItHot:-> false
+```
 
-```
-* Usage
-```kotlin
-val standardPackage = HostingPackageFactory.getHostingFrom(HostingPackageType.STANDARD)
-```
+## `Programming example observation`
 * It helps in keeping all the creation of objects in place
-
-## `Things to keep in mind for creation logic`
-* If lot of objects types are involved, the factory class itself might become bloated and hard to test since one class itself is responsible for all the creation part.
+* If a lot of object types are involved, the factory class itself might become bloated and hard to test since one class itself is responsible for all the creation parts.
