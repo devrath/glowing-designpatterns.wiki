@@ -1,3 +1,21 @@
+![singleton](https://github.com/devrath/glowing-designpatterns/assets/1456191/9722aaca-2f2a-4fd8-b602-e5eb28db8af9)
+
+<div align="center">
+  
+| **``Contents``** |
+| ------------ |
+| [Gangs of Four(GOF) - Definition]() |
+| [General reference scenario]() |
+| [Examples in Android]() |
+
+</div>
+
+
+## `Gangs of Four(GOF) - Definition`
+The singleton pattern restricts the initialization of a class to ensure that only one instance of the class can be created.
+
+
+
 ## `Defining the concept`
 * This type of pattern signifies that there should be a single instance of object available which is having a global access point.
 * This is useful in a scenario where we want to restrict the creation of multiple instances because wherever its used its the same state needed like a database or a network object. 
