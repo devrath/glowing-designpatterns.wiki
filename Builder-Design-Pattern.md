@@ -1,3 +1,5 @@
+![Chinese-Buffet-Songoku-Shinagawa-Prince-Hotel-tokyo_170404_1](https://github.com/devrath/glowing-designpatterns/assets/1456191/a89f82ce-7769-41ed-b00d-e6fccb23f468)
+
 <div align="center">
   
 | **``Contents``** |
@@ -17,8 +19,6 @@ Separating the construction of the object from its representation.
 
 
 ## `General reference scenario`
-![Chinese-Buffet-Songoku-Shinagawa-Prince-Hotel-tokyo_170404_1](https://github.com/devrath/glowing-designpatterns/assets/1456191/a89f82ce-7769-41ed-b00d-e6fccb23f468)
-
 * Consider a scenario where you have gone for brunch in a hotel 🏨  
 * In the hotel there are many items on the table so you can take them one by one.
 * Now as you travel 🗺️ one by one on each item some you want and add it to your plate to eat and others you don't add and ignore but you could have added it if you wanted it. 
