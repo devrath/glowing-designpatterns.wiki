@@ -2,7 +2,7 @@
   
 | **``Contents``** |
 | ------------ |
-| [Gangs of Four(GOF) - Definition]() |
+| [Gangs of Four(GOF) - Definition](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Builder-Design-Pattern#gangs-of-fourgof---definition) |
 | [General reference scenario](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Builder-Design-Pattern#general-reference-scenario) |
 | [In the context of programming](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Builder-Design-Pattern#in-the-context-of-programming) |
 | [Examples in Android](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Builder-Design-Pattern#examples-in-android) |
