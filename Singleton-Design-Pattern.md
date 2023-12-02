@@ -5,16 +5,15 @@
 | **``Contents``** |
 | ------------ |
 | [Gangs of Four(GOF) - Definition]() |
-| [General reference scenario]() |
-| [Examples in Android]() |
+| [Defining the concept]() |
+| [Creating and using singleton in kotlin]() |
+| [Things to keep in mind while using singleton]() |
 
 </div>
 
 
 ## `Gangs of Four(GOF) - Definition`
 The singleton pattern restricts the initialization of a class to ensure that only one instance of the class can be created.
-
-
 
 ## `Defining the concept`
 * This type of pattern signifies that there should be a single instance of object available which is having a global access point.
