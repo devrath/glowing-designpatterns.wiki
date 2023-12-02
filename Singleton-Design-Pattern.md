@@ -1,13 +1,13 @@
-![singleton](https://github.com/devrath/glowing-designpatterns/assets/1456191/9722aaca-2f2a-4fd8-b602-e5eb28db8af9)
+![RCO057_1634128686](https://github.com/devrath/glowing-designpatterns/assets/1456191/d1c8a375-2ae5-49d1-918f-f3f02add7e8d)
 
 <div align="center">
   
 | **``Contents``** |
 | ------------ |
-| [Gangs of Four(GOF) - Definition]() |
-| [Defining the concept]() |
-| [Creating and using singleton in kotlin]() |
-| [Things to keep in mind while using singleton]() |
+| [Gangs of Four(GOF) - Definition](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#gangs-of-fourgof---definition) |
+| [Defining the concept](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#defining-the-concept) |
+| [Creating and using singleton in kotlin](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#creating-and-using-singleton-in-kotlin) |
+| [Things to keep in mind while using singleton](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#things-to-keep-in-mind-while-using-singleton) |
 
 </div>
 
@@ -17,7 +17,8 @@ The singleton pattern restricts the initialization of a class to ensure that onl
 
 ## `Defining the concept`
 * This type of pattern signifies that there should be a single instance of object available which is having a global access point.
-* This is useful in a scenario where we want to restrict the creation of multiple instances because wherever its used its the same state needed like a database or a network object. 
+* This is useful in a scenario where we want to restrict the creation of multiple instances because wherever it's used it's the same state needed like a database or a network object.
+* It's the `One above all`  
 
 ## `Creating and using singleton in kotlin`
 * Unlike other languages, defining a singleton is very simple 
