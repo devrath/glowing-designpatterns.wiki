@@ -1,3 +1,7 @@
+![1516900483662](https://github.com/devrath/glowing-designpatterns/assets/1456191/1bdcbf10-8d59-43f8-8f2b-3ba65dbcc98f)
+
+
+
 # When to use this pattern
 - Assume there is a data source that we can call an `observable` and there are many clients who are `observers` listening for the change in the data of the `observable. When there is a change in `observable` all the observers are notified.
 - Now we need The `data source` to talk to all the `observers` without being tightly coupled.
@@ -7,19 +11,3 @@
 
  
 
-***
-
-| Projects |
-| -- |
-| [DataChangeNotify](https://github.com/devrath/glowing-designpatterns/wiki/Observer-design-pattern#project-datachangenotify) |
-
-
-
-***
-
-
-
-### **`Project`**: DataChangeNotify
-* [CODE](https://github.com/devrath/glowing-designpatterns/tree/main/DesignPatterns/ObserverDesignPattern/DataChangeNotify)
-
-![representation](https://github.com/devrath/glowing-designpatterns/blob/main/images/observerDpDemo.png)
