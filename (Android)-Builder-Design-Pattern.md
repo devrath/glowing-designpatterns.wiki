@@ -4,13 +4,13 @@
 * Consider a scenario where you have gone for brunch in a hotel 🏨  
 * In the hotel there are many items on the table so you can take them one by one.
 * Now as you travel 🗺️ one by one on each item some you want and add it to your plate to eat and others you don't add and ignore but you could have added it if you wanted it. 
-* Meaning to say that adding somethings is optional and not compulsory.
+* Meaning to say that adding something is optional and not compulsory.
 * In the end once the items on the plate are ready, we start to eat the food.
 
-### **In the context of programming**: 
+## `In the context of programming`: 
 Thus, the Builder pattern simplifies the process of creating objects and we choose the properties that we apply for an object and finally build the object. A different set of choices will result in a different object.
  
-### `Examples in Android`
+## `Examples in Android`
 #### Example 1:-> Used in building the alert dialog
 ```kotlin
 AlertDialog.Builder(this)
@@ -31,4 +31,7 @@ Retrofit.Builder()
 .addConverterFactory(GsonConverterFactory.create())
 .build()
 ```
+
+
+
 
