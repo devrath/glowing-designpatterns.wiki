@@ -1,1 +1,1 @@
-![Footer](https://github.com/devrath/devrath/blob/master/images/dino.gif)
+.
