@@ -1,3 +1,32 @@
+![industries-banner](https://github.com/devrath/glowing-designpatterns/assets/1456191/b0b983cf-cd6b-4697-87f0-7292e5d43cee)
+
+<div align="center">
+  
+| **``Contents``** |
+| ------------ |
+| [Gangs of Four(GOF) - Definition]() |
+| [General reference scenario]() |
+| [In the context of programming]() |
+| [Examples in Android]() |
+| [Programming example]() |
+| [Programming example observation]() |
+
+</div>
+
+
+## `Gangs of Four(GOF) - Definition`
+This design pattern takes the responsibility of instantiating the object from the existing class to the factory class.
+
+## `General reference scenario`
+
+
+
+
+
+
+
+
+
 ## `Defining the factory design pattern`
 * As the name suggests, this pattern takes care of the logic involved in creating the object.
 * It takes input and based on the input the object is created or instantiated.
