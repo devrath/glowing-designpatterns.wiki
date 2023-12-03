@@ -4,10 +4,10 @@
   
 | **``Contents``** |
 | ------------ |
-| [Gangs of Four(GOF) - Definition]() |
-| [General reference scenario]() |
-| [Generic example]() |
-| [Examples in Android]() |
+| [Gangs of Four(GOF) - Definition](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Adapter-Design-Pattern#gangs-of-fourgof---definition) |
+| [General reference scenario](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Adapter-Design-Pattern#general-reference-scenario) |
+| [Examples in Android](https://github.com/devrath/glowing-designpatterns/wiki/(Android)-Adapter-Design-Pattern#examples-in-android) |
+| [Programming Example]() |
 
 </div>
 
@@ -34,4 +34,4 @@ Provides an interface between two unrelated entities so that they can work toget
 * There will be a data source in the `activity/fragment` and we need to display it in a certain way in the list.
 * The adapter will form a mediation between the data source and how it should be displayed.
 
-
+## `Programming Example`
