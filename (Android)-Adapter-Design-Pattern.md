@@ -1,54 +1,37 @@
-## `About adapter pattern`
-* We can consider an adapter pattern like the adapter of a computer for reading many types of cards.
-* We use a single adapter for all types.
+![usb-charger-adapter-mobile-power-charger-smartphone-banner-blue-background-flat-lay-top-view-copy-space-photo_526934-3056](https://github.com/devrath/glowing-designpatterns/assets/1456191/994e940c-8bb8-46b7-a1fa-217b09141f93)
 
-## Example
+<div align="center">
+  
+| **``Contents``** |
+| ------------ |
+| [Gangs of Four(GOF) - Definition]() |
+| [General reference scenario]() |
+| [Generic example]() |
+| [Examples in Android]() |
+
+</div>
+
+## `Gangs of Four(GOF) - Definition`
+Provides an interface between two unrelated entities so that they can work together.
+
+## `General reference scenario`
 * Consider there is a new device we want to connect to our `computer` via `Bluetooth`
 * `Computer` has a `Bluetooth` device which connects to external devices via `Bluetooth
 * The software of the new device that has to be connected to the computer is different.
 * Similarly the software of the computer Bluetooth is different.
-* Our goal is to make a link between them but both are different and can't be linked directly.
+* Our goal is to link them but both are different and can't be linked directly.
 * We use the adapter pattern to solve this problem.
 
-```java
-class ThirdPartyBluetoothDevice {
-    // ---- > Third party bluetooth device implementation
-}
-```
+## `Examples in Android`
 
-```java
-class ComputerBluetooth {
-    ThirdPartyBluetoothDevice thirdPartyBluetoothDevice
-    public void connectDevices()
-        connect(bluetoothDevice); // we can't do it
-    }
-}
-```
-
-_**`We need to make an adapter class and make our new device that has a Bluetooth compatible with our computer Bluetooth`**_
-
-```java
-class BluetoothDeviceAdapter {
+<div align="center">
   
-  private final ThirdPartyBluetoothDevice thirdPartyBluetoothDevice;
-  
-  public BluetoothDeviceAdapter(final ThirdPartyBluetoothDevice thirdPartyBluetoothDevice) {
-        this.thirdPartyBluetoothDevice = thirdPartyBluetoothDevice;
-  }
+![Untitled Diagram drawio](https://github.com/devrath/glowing-designpatterns/assets/1456191/68d7d484-ba97-40f9-ac06-72c30c798ee2)
 
-  public void connect(final ThirdPartyBluetoothDevice thirdPartyBluetoothDevice){
-       ComputerBluetooth computerBluetooth = new ComputerBluetooth(
-                                                                   new ThirdPartyBluetoothDevice( 
-                                                                               thirdPartyBluetoothDevice.getName(),
-                                                                               thirdPartyBluetoothDevice.getPortNumber()
-                                                                   ))
-       connect(computerBluetooth);
-  }
-}
-```
-_**`We use it as follows`**_
+</div>
 
-```java
-BluetoothDeviceAdapter bluetoothDeviceAdapter = new BluetoothDeviceAdapter(ThirdPartyBluetoothDevice());
-bluetoothDeviceAdapter.connect(bluetoothDeviceAdapter)
-```
+* One good example in Android programming is the usage of an adapter in populating the list.
+* There will be a data source in the `activity/fragment` and we need to display it in a certain way in the list.
+* The adapter will form a mediation between the data source and how it should be displayed.
+
+
