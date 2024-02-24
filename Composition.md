@@ -4,8 +4,8 @@
   * [`Definition`]()
   * [`Example`]() 
   * [`Why we use composition in object-oriented programming`]()
-  * [Problem]()
-  * [Solution]() 
+  * [`Problem`]()
+  * [`Solution`]() 
 
 ## `Definition`
 When an object contains references to another object, It is called a composition
