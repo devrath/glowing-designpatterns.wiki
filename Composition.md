@@ -1,11 +1,9 @@
 ![Composition (1)](https://github.com/devrath/glowing-designpatterns/assets/1456191/8d89bc17-efbd-47fb-aec7-775d78a59fa3)
 
 * `CONTENTS`
-  * [`Definition`]()
-  * [`Example`]() 
-  * [`Why we use composition in object-oriented programming`]()
-  * [`Problem`]()
-  * [`Solution`]() 
+  * [`Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Composition#definition)
+  * [`Example`](https://github.com/devrath/glowing-designpatterns/wiki/Composition#example) 
+  * [`Why we use composition in object-oriented programming`](https://github.com/devrath/glowing-designpatterns/wiki/Composition#why-we-use-composition-in-object-oriented-programming)
 
 ## `Definition`
 When an object contains references to another object, It is called a composition
