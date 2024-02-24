@@ -59,6 +59,7 @@ public class FileCompressor {
 **Solution**
 * We can delegate parts of the code to separate helper classes and modify the above code below. 
 * Basically for all the responsibilities that do not belong to this class, We have moved the responsibilities to the helper class.
+* The solution of using the helper class helps in delegating the `secondary responsibility` to helper class thus `single responsibility` is preserved. 
 
 ```kotlin
 public class FileCompressorV3 {
