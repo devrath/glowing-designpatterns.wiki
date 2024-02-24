@@ -1,5 +1,12 @@
 ![Composition (1)](https://github.com/devrath/glowing-designpatterns/assets/1456191/8d89bc17-efbd-47fb-aec7-775d78a59fa3)
 
+* `CONTENTS`
+  * [`Definition`]()
+  * [`Example`]() 
+  * [`Why we use composition in object-oriented programming`]()
+  * [Problem]()
+  * [Solution]() 
+
 ## `Definition`
 When an object contains references to another object, It is called a composition
 
@@ -22,3 +29,52 @@ class Student {
 
 }
 ```
+
+## `Why we use composition in object-oriented programming`
+**Problem**
+* Consider the `FileCompressor` class below, Observe that clearly it is violating the `Single Responsibility Principle`.
+* Because apart from compressing the file, This class also involved reading the files and writing the files.
+
+```java
+public class FileCompressor {
+    public void compressFile(String filePath, String compressedFilePath) {
+        File file = new File(filePath);
+        byte[] uncompressedBytes = readFile(file);
+        byte[] compressedBytes = compress(uncompressedBytes);
+        writeBytesToFile(compressedBytes, compressedFilePath);
+    }
+
+    private byte[] readFile(File file) {
+        // read the bytes from a file
+    }
+
+    private byte[] compress(byte[] uncompressedBytes) {
+        // compress the bytes
+    }
+
+    private void writeBytesToFile(byte[] bytes, String filePath) {
+        // write bytes to the given file path
+    }
+    
+}
+```
+**Solution**
+* We can delegate parts of the code to separate helper classes and modify the above code below. 
+* Basically for all the responsibilities that do not belong to this class, We have moved the responsibilities to the helper class.
+
+```kotlin
+public class FileCompressorV3 {
+    private FilesHelper filesHelper;
+
+    public void compressFile(String filePath, String compressedFilePath) {
+        byte[] uncompressedBytes = filesHelper.readFile(filePath);
+        byte[] compressedBytes = compress(uncompressedBytes); 
+        filesHelper.writeToFile(compressedFilePath,compressedBytes);
+    }
+    
+    private byte[] compress(byte[] uncompressedBytes) {
+        // compress the bytes
+    }
+}
+```
+
