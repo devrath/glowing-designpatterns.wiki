@@ -4,6 +4,7 @@
   * [`Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Composition#definition)
   * [`Example`](https://github.com/devrath/glowing-designpatterns/wiki/Composition#example) 
   * [`Why we use composition in object-oriented programming`](https://github.com/devrath/glowing-designpatterns/wiki/Composition#why-we-use-composition-in-object-oriented-programming)
+  * [`Goal of composition`]()
 
 ## `Definition`
 When an object contains references to another object, It is called a composition
@@ -59,7 +60,8 @@ public class FileCompressor {
 **Solution**
 * We can delegate parts of the code to separate helper classes and modify the above code below. 
 * Basically for all the responsibilities that do not belong to this class, We have moved the responsibilities to the helper class.
-* The solution of using the helper class helps in delegating the `secondary responsibility` to helper class thus `single responsibility` is preserved. 
+* The solution of using the helper class helps in delegating the `secondary responsibility` to the helper class thus `single responsibility` is preserved. 
+* `FilesHelper` class encloses composition and the `FileCompressorV3` class is a composite class.
 
 ```kotlin
 public class FileCompressorV3 {
@@ -76,4 +78,12 @@ public class FileCompressorV3 {
     }
 }
 ```
+##`Goal of composition` 
+* Reuse the responsibility of existing classes
+  * Basically if you have a collection of third-party classes, You can make a composite object of those classes and use them in your class.
+* Delegating the secondary responsibility to other classes.
 
+## `Composition Benifits`
+* Code reuse
+* Path to single responsibility
+* Better readability
