@@ -17,3 +17,8 @@
 * The principle that deals with subtypes is `Liskov substitution Principle`.
 * A class can be a sub-type if a class satisfies the `Liskov substitution Principle`.
 * There has to be `Is-a` relationship between parent and child.
+
+## `Inheriting the flaws` 🤔 
+* Be sure when you are inheriting the class, The flaws are also inherited.
+* Instead you can use composition that lets you hide these flaws.
+* `Ex:->` Usage of context in the android, See its usage everywhere given if it's not needed. So they forced the usage of context to all the android developers in the world which is a bad design.
