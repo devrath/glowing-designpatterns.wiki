@@ -4,7 +4,9 @@
   * [`Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Composition#definition)
   * [`Example`](https://github.com/devrath/glowing-designpatterns/wiki/Composition#example) 
   * [`Why we use composition in object-oriented programming`](https://github.com/devrath/glowing-designpatterns/wiki/Composition#why-we-use-composition-in-object-oriented-programming)
-  * [`Goal of composition`]()
+  * [`Goal of composition`](https://github.com/devrath/glowing-designpatterns/wiki/Composition#goal-of-composition)
+  * [`Composition Benifits`](https://github.com/devrath/glowing-designpatterns/wiki/Composition#composition-benifits)
+
 
 ## `Definition`
 When an object contains references to another object, It is called a composition
