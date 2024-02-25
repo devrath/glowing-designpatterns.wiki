@@ -78,7 +78,7 @@ public class FileCompressorV3 {
     }
 }
 ```
-##`Goal of composition` 
+## `Goal of composition` 
 * Reuse the responsibility of existing classes
   * Basically if you have a collection of third-party classes, You can make a composite object of those classes and use them in your class.
 * Delegating the secondary responsibility to other classes.
