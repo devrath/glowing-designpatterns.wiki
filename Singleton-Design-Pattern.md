@@ -10,7 +10,7 @@
 | [`Creating and using singleton in kotlin`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#creating-and-using-singleton-in-kotlin) |
 | [`Things to keep in mind while using singleton`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#things-to-keep-in-mind-while-using-singleton) |
 | [`Example with code`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#example-with-code) |
-| [`Role of volatile in defining the singleton`]() |
+| [`Role of volatile in defining the singleton`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#role-of-volatile-in-defining-the-singleton) |
 
 </div>
 
