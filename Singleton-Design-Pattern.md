@@ -41,4 +41,28 @@ ExampleSingleton.exampleMethod()
 ## `Things to keep in mind while using singleton`
 * Even though it is the simplest of all the patterns, There is more possibility that it might be overused and result in scenario where it is hard to track the state and may become hard to maintain.
 
+## `Example with code`
+```java
+public class CacheManager implements Serializable, Cloneable {
+    private static volatile CacheManager instance;
+
+    // Private constructor to prevent external instantiation.
+    private CacheManager() { }
+
+    // Method to retrieve the singleton instance.
+    private static CacheManager getInstance() {
+        if (instance == null) {
+            synchronized (CacheManager.class) {
+                // Double-check to ensure a single instance is created.
+                if (instance == null) {
+                    instance = new CacheManager();
+                }
+            }
+        }
+        return instance;
+    }
+}
+```
+
+
 
