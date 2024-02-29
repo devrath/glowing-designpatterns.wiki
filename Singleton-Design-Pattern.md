@@ -45,7 +45,7 @@ ExampleSingleton.exampleMethod()
 
 ## `Example with code`
 ```java
-public class CacheManager implements Serializable, Cloneable {
+public class CacheManager {
     private static volatile CacheManager instance;
 
     // Private constructor to prevent external instantiation.
@@ -66,6 +66,13 @@ public class CacheManager implements Serializable, Cloneable {
 }
 ```
 ## `Role of volatile in defining the singleton`
+The `volatile` keyword addresses the issues regarding thread safety and visibility in the multi-threaded environment.
+* If we do not use `volatile` keyword, There is a possibility that multiple threads might see different values of the instance of this class due to thread caching. 
+* Because of this multiple instances of singleton being created violating the singleton pattern.
+* Using `volatile` ensures that the changes from one thread are visible to other threads ensuring an updated instance is available immediately.
+
+
+
 
 
 
