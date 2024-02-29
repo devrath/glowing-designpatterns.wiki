@@ -5,6 +5,7 @@
 | **``Contents``** |
 | ------------ |
 | [Gangs of Four(GOF) - Definition](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#gangs-of-fourgof---definition) |
+| [Our Definition]() |
 | [Defining the concept](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#defining-the-concept) |
 | [Creating and using singleton in kotlin](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#creating-and-using-singleton-in-kotlin) |
 | [Things to keep in mind while using singleton](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#things-to-keep-in-mind-while-using-singleton) |
@@ -14,6 +15,10 @@
 
 ## `Gangs of Four(GOF) - Definition`
 The singleton pattern restricts the initialization of a class to ensure that only one instance of the class can be created.
+
+## `Our Definition`
+This design pattern ensures that an instance of a class can be created only once and make its instance globally available. 
+
 
 ## `Defining the concept`
 * This type of pattern signifies that there should be a single instance of object available which is having a global access point.
