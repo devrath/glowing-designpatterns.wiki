@@ -4,11 +4,11 @@
   
 | **``Contents``** |
 | ------------ |
-| [Gangs of Four(GOF) - Definition](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#gangs-of-fourgof---definition) |
-| [Our Definition](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#our-definition) |
-| [Defining the concept](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#defining-the-concept) |
-| [Creating and using singleton in kotlin](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#creating-and-using-singleton-in-kotlin) |
-| [Things to keep in mind while using singleton](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#things-to-keep-in-mind-while-using-singleton) |
+| [`Gangs of Four(GOF) - Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#gangs-of-fourgof---definition) |
+| [`Our Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#our-definition) |
+| [`Defining the concept`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#defining-the-concept) |
+| [`Creating and using singleton in kotlin`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#creating-and-using-singleton-in-kotlin) |
+| [`Things to keep in mind while using singleton`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#things-to-keep-in-mind-while-using-singleton) |
 
 </div>
 
