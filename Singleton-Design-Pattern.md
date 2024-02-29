@@ -11,8 +11,8 @@
 | [`Things to keep in mind while using singleton`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#things-to-keep-in-mind-while-using-singleton) |
 | [`Example with code`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#example-with-code) |
 | [`Role of volatile in defining the singleton`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#role-of-volatile-in-defining-the-singleton) |
-| [`Benefits of singleton`]() |
-| [`Drawbacks of singleton`]() |
+| [`Benefits of singleton`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#benefits-of-singleton) |
+| [`Drawbacks of singleton`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#drawbacks-of-singleton) |
 
 </div>
 
@@ -78,8 +78,9 @@ The `volatile` keyword addresses the issues regarding thread safety and visibili
 * No composition overhead --> Because we just reach out to an object and use it, instead of building the composition of objects as a whole.
 
 ## `Drawbacks of singleton`
-
-
+* It has a global static state, So all the problems associated with a global state apply to singleton as well.
+* Singleton are hidden dependencies inside your classes.
+* Singleton can form `circular dependencies` thus intercoupled in complex ways.
 
 
 
