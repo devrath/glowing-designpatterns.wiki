@@ -11,6 +11,8 @@
 | [`Things to keep in mind while using singleton`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#things-to-keep-in-mind-while-using-singleton) |
 | [`Example with code`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#example-with-code) |
 | [`Role of volatile in defining the singleton`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#role-of-volatile-in-defining-the-singleton) |
+| [`Benefits of singleton`]() |
+| [`Drawbacks of singleton`]() |
 
 </div>
 
@@ -70,6 +72,12 @@ The `volatile` keyword addresses the issues regarding thread safety and visibili
 * If we do not use `volatile` keyword, There is a possibility that multiple threads might see different values of the instance of this class due to thread caching. 
 * Because of this multiple instances of singleton being created violating the singleton pattern.
 * Using `volatile` ensures that the changes from one thread are visible to other threads ensuring an updated instance is available immediately.
+
+## `Benefits of singleton`
+* With the help of a singleton, We can share the state between two objects in the application.
+* No composition overhead --> Because we just reach out to an object and use it, instead of building the composition of objects as a whole.
+
+## `Drawbacks of singleton`
 
 
 
