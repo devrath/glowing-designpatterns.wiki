@@ -13,4 +13,4 @@
 
 
 ## `Visual Representation`
-![dev](https://github.com/devrath/glowing-designpatterns/assets/1456191/5dfb3fd6-81cf-4057-abe4-79eba2c739e1)
+![dev](https://github.com/devrath/glowing-designpatterns/assets/1456191/a034f8f2-2e00-483b-a338-be67cf4c0c2b)
