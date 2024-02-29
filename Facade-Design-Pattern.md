@@ -4,9 +4,8 @@
   
 | **``Contents``** |
 | ---------------- |
-| [`Definition`]() |
-| [`Visual Representation`]() |
-
+| [`Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#definition) |
+| [`Visual Representation`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#visual-representation) |
 
 </div>
 
