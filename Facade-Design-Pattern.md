@@ -59,8 +59,6 @@ This way teams do not need to know the internal workings of another module.
 
 </div>
 
-<div align="center">
-
 ```kotlin
 
 public interface IkfcBrand {
