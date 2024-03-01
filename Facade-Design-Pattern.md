@@ -4,12 +4,12 @@
   
 | **``Contents``** |
 | ---------------- |
-| [`Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#definition) |
+| [`Gangs of Four(GOF) - Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#gangs-of-fourgof---definition) |
 | [`Visual Representation`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#visual-representation) |
 
 </div>
 
-## `Definition`
+## `Gangs of Four(GOF) - Definition`
 
 
 ## `Visual Representation`
