@@ -6,6 +6,7 @@
 | ---------------- |
 | [`Gangs of Four(GOF) - Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#gangs-of-fourgof---definition) |
 | [`Visual Representation`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#visual-representation) |
+| [`Benefits of Facade`]() |
 
 </div>
 
@@ -32,4 +33,5 @@ Facade defines a higher-level interface that makes sub-systems easier to use
 * `Facade` is an abstraction over several components.
 
 
+## `Benefits of Facade`
 
