@@ -39,5 +39,8 @@ Facade defines a higher-level interface that makes sub-systems easier to use
 * _**You can even hide the sub-system by making them private**_: This is a way to let the clients not even be aware of the sub-system. Doing so you can `re-arrange`,`de-coupled, and modify the sub-systems without affecting the clients.
  
 ## `Facade use-cases`
-
-
+* _**Abstraction of a complex sub-system in a project**_: Accounting software system where there are a bunch of packages and classes that deal with taxes. In such scenarios `we can have a facade` or `several facades` that abstract the functionalities of calculating taxes. The `Facade` will still be proxies and the underlying implementation will still be broken down into individual components that satisfy the `SOLID` design pattern.
+* _**Efficient collaboration of project where modules are developed by independent teams**_: Say you have a project where each team is developing individual implementations, `Each team can produce a facade` that the other team can use to communicate with that module.
+This way teams do not need to know the internal workings of another module.
+* _**Third-party library and frameworks**_: If you are developing some libraries that other people use the facade is useful in this context.
+* _**In the context of code refactoring**_: When dealing with `legacy code`, We can have the code enclosed in the facade and the interface is exposed.
