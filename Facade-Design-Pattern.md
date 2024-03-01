@@ -7,7 +7,7 @@
 | [`Gangs of Four(GOF) - Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#gangs-of-fourgof---definition) |
 | [`Visual Representation`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#visual-representation) |
 | [`Benefits of Facade`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#benefits-of-facade) |
-| [`Facade use-cases`]() |
+| [`Facade use-cases`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#facade-use-cases) |
 
 </div>
 
