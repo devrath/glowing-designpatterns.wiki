@@ -8,6 +8,8 @@
 | [`Visual Representation`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#visual-representation) |
 | [`Benefits of Facade`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#benefits-of-facade) |
 | [`Facade use-cases`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#facade-use-cases) |
+| [`Example`]() |
+
 
 </div>
 
@@ -43,4 +45,95 @@ Facade defines a higher-level interface that makes sub-systems easier to use
 * _**Efficient collaboration of project where modules are developed by independent teams**_: Say you have a project where each team is developing individual implementations, `Each team can produce a facade` that the other team can use to communicate with that module.
 This way teams do not need to know the internal workings of another module.
 * _**Third-party library and frameworks**_: If you are developing some libraries that other people use the facade is useful in this context.
-* _**In the context of code refactoring**_: When dealing with `legacy code`, We can have the code enclosed in the facade and the interface is exposed.
+* _**In the context of code refactoring**_: When dealing with `legacy code`, We can have the code enclosed in the facade, and the interface is exposed.
+
+
+## `Example`
+
+<div align="center">
+
+  <img src="https://github.com/devrath/glowing-designpatterns/assets/1456191/3916f8e3-3733-47a5-b728-3dd5cf763ef1" 
+       alt="collection"
+       width="350"
+       height="700">
+
+</div>
+
+<div align="center">
+
+```kotlin
+
+public interface IkfcBrand {
+    void provideFood();
+}
+
+public class ChickenBurger implements IkfcBrand {
+    @Override
+    public void provideFood() {
+        System.out.println("ChickenBurger is cooked and provided");
+    }
+}
+
+public class PopcornChicken implements IkfcBrand{
+    @Override
+    public void provideFood() {
+        System.out.println("PopcornChicken is cooked and provided");
+    }
+}
+
+public class VegBurger implements IkfcBrand{
+    @Override
+    public void provideFood() {
+        System.out.println("VegBurger is cooked and provided");
+    }
+}
+
+public interface ZomatoFacade {
+
+    void provideChickenBurger();
+    void providePopcornChicken();
+    void provideVegBurger();
+
+}
+
+
+public class ZomatoImpl implements ZomatoFacade{
+
+    private final ChickenBurger chickenBurger;
+    private final PopcornChicken popcornChicken;
+    private final VegBurger vegBurger;
+
+    public ZomatoImpl(){
+        chickenBurger = new ChickenBurger();
+        popcornChicken = new PopcornChicken();
+        vegBurger = new VegBurger();
+    }
+
+    @Override
+    public void provideChickenBurger() {
+        chickenBurger.provideFood();
+    }
+
+    @Override
+    public void providePopcornChicken() {
+        popcornChicken.provideFood();
+    }
+
+    @Override
+    public void provideVegBurger() {
+        vegBurger.provideFood();
+    }
+
+}
+
+
+fun main(args: Array<String>) {
+
+    val zomatoImpl : ZomatoFacade = ZomatoImpl()
+
+    zomatoImpl.provideVegBurger()
+    zomatoImpl.provideChickenBurger()
+    zomatoImpl.providePopcornChicken()
+
+}
+```
