@@ -6,7 +6,8 @@
 | ---------------- |
 | [`Gangs of Four(GOF) - Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#gangs-of-fourgof---definition) |
 | [`Visual Representation`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#visual-representation) |
-| [`Benefits of Facade`]() |
+| [`Benefits of Facade`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#benefits-of-facade) |
+| [`Facade use-cases`]() |
 
 </div>
 
@@ -32,6 +33,11 @@ Facade defines a higher-level interface that makes sub-systems easier to use
 * `Facade` basically hides the internals of classes of the subsystem as the `clients` are not interested in the workings.
 * `Facade` is an abstraction over several components.
 
-
 ## `Benefits of Facade`
+* _**It provides a simpler interface for clients that do not need advanced customizations**_: Most of the time, the Client wants to communicate with the subsystem for general scenarios, The interface provides to suffice that, Still a client can communicate to the sub-system directly but it does not have to.
+* _**Decouple the client from the implementation details of the sub-systems**_: The client needs the functionality, They do not care how the sub-system is composed, They just want to perform something.
+* _**You can even hide the sub-system by making them private**_: This is a way to let the clients not even be aware of the sub-system. Doing so you can `re-arrange`,`de-coupled, and modify the sub-systems without affecting the clients.
+ 
+## `Facade use-cases`
+
 
