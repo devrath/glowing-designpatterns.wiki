@@ -4,12 +4,13 @@
   
 | **``Contents``** |
 | ---------------- |
-| [`Gangs of Four(GOF) - Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#gangs-of-fourgof---definition) |
+| [`Gangs of Four(GOF) - Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#gangs-of-fourgof---definition) |
 | [`Visual Representation`](https://github.com/devrath/glowing-designpatterns/wiki/Facade-Design-Pattern#visual-representation) |
 
 </div>
 
 ## `Gangs of Four(GOF) - Definition`
+Facade defines a higher-level interface that makes sub-systems easier to use
 
 
 ## `Visual Representation`
