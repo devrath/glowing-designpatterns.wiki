@@ -1,13 +1,16 @@
 ![95223942-77cc-4afc-9451-698a2b5e1f79-jumbo21x9_militarystrategyjpeg](https://github.com/devrath/glowing-designpatterns/assets/1456191/fcc1b58b-9545-4770-a20d-12a28c1e6f3a)
 
 
+# Gangs of Four(GOF) - Definition
+Allows you to define a family of algorithms, encapsulate each one of them, and make them interchangeable
 
+# Our - Definition
+* It allows the behavior of an object to be selected at runtime.
+* we can define a group of algorithms and apply them at runtime for a certain strategy. 
 
-# Why we use this pattern
-- This design pattern is similar to the `state design pattern` but they are not exactly the same.
-- We use the `Strategy` design pattern to have a feature implementation applied to a module, tomorrow we can change the feature for that module by adding a different mechanism to the module without modifying the module itself.
-- Clients can choose the type of features applied to the module based on their wish.
-- This is different from the `state design pattern` in a way because they're all the implementations have the same states but a different way of using the states, but in the `strategy design pattern` entire feature is different. 
+# Understanding from the below example
+* See there are 4 algorithms. 2 algorithms from `compression` and 2 more algorithms from `filtering`.
+* We applied the `image handling strategy` that consists of compression and filtering.
 
 
 ***
