@@ -12,13 +12,10 @@
 
 ***
 
-| Projects |
-| -- |
-| [ImageStorage](https://github.com/devrath/glowing-designpatterns/wiki/Strategy-Design-Pattern#project-imagestorage) |
-
-
-***
-
+* **`UseCases`**
+  * `Image Handling`  
+    * [`UseCase Representation`](https://github.com/devrath/glowing-designpatterns/wiki/Strategy-Design-Pattern#usecase-representation)
+    * [`Code`](https://github.com/devrath/glowing-designpatterns/wiki/Strategy-Design-Pattern#code)
 
 
 ### **`UseCase Representation`** 
