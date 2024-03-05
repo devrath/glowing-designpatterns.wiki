@@ -5,10 +5,11 @@
 | **``Contents``** |
 | ------------ |
 | [`Gangs of Four(GOF) - Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Singleton-Design-Pattern#gangs-of-fourgof---definition) |
-| [`Our - Definition`]() |
-| [`Understanding from the below example`]() |
-| [`Examples`]() |
+| [`Our - Definition`](https://github.com/devrath/glowing-designpatterns/wiki/Strategy-Design-Pattern#our---definition) |
+| [`Understanding from the below example`](https://github.com/devrath/glowing-designpatterns/wiki/Strategy-Design-Pattern#understanding-from-the-below-example) |
+| [`Examples`](https://github.com/devrath/glowing-designpatterns/wiki/Strategy-Design-Pattern#examples) |
 
+</div>
 
 # Gangs of Four(GOF) - Definition
 Allows you to define a family of algorithms, encapsulate each one of them, and make them interchangeable
