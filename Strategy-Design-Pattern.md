@@ -17,6 +17,7 @@ Allows you to define a family of algorithms, encapsulate each one of them, and m
 # Our - Definition
 * It allows the behavior of an object to be selected at runtime.
 * we can define a group of algorithms and apply them at runtime for a certain strategy. 
+* Strategy pattern is useful when we have multiple algorithms for specific tasks and we want our application to be flexible to choose any of the algorithms at runtime for specific tasks.
 
 # Understanding from the below example
 * See there are 4 algorithms. 2 algorithms from `compression` and 2 more algorithms from `filtering`.
