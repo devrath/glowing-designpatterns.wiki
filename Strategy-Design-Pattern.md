@@ -21,8 +21,76 @@
 
 
 
-### **`Project`**: ImageStorage 
-* [CODE](https://github.com/devrath/glowing-designpatterns/tree/main/DesignPatterns/StrategyDesignPattern/ImageStorage)
-
+### **`UseCase Representation`** 
 ![ImageStorage](https://github.com/devrath/glowing-designpatterns/blob/main/images/strategyDesignDemo1.png)
 
+### **`Code`**
+```kotlin
+// <--------------> Compression Algorithm and Implementation <--------------->
+interface ICompresser {
+    fun compress(fileLocation:String)
+}
+
+class JpegCompressor : ICompresser {
+    override fun compress(fileLocation: String) {
+        println("JPEG Compression Logic is applied for file at location: $fileLocation")
+    }
+}
+
+class PngCompressor : ICompresser {
+    override fun compress(fileLocation: String) {
+        println("PNG Compression Logic is applied for file at location: $fileLocation")
+    }
+}
+// <--------------> Compression Algorithm and Implementation <--------------->
+
+// <--------------> Filter Algorithm and Implementation <-------------------->
+interface IFilter {
+    fun apply(fileLocation:String)
+}
+
+class RetroFilter : IFilter {
+    override fun apply(fileLocation: String) {
+        println("Retro Filter Logic is applied for file at location: $fileLocation")
+    }
+}
+
+class BlackAndWhiteFilter : IFilter {
+    override fun apply(fileLocation: String) {
+        println("B&W Filter Logic is applied for file at location: $fileLocation")
+    }
+}
+// <--------------> Filter Algorithm and Implementation <-------------------->
+
+/**
+ * <----------------> STRATEGY:-> Apply a filter and compress the image <---->
+ */
+class ImageHandlingStrategy(
+    private val fileLocation : String,
+    private val imgCompressor : ICompresser,
+    private val imgFilter : IFilter
+) {
+
+    fun storeImage(){
+        // Compress the image
+        imgCompressor.compress(fileLocation)
+        // Apply filter for the image
+        imgFilter.apply(fileLocation)
+    }
+
+}
+// <----------------> STRATEGY:-> Apply a filter and compress the image <---->
+
+// <----------------> Initiation Logic of Algorithm  <----------------------->
+fun main(args: Array<String>) {
+
+    val demo = ImageHandlingStrategy(
+        fileLocation = "c/pics/fileName.webp",
+        imgCompressor = PngCompressor(),
+        imgFilter = RetroFilter()
+    )
+
+    demo.storeImage()
+}
+// <----------------> Initiation Logic of Algorithm  <----------------------->
+```
